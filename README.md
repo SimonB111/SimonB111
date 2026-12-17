@@ -2,7 +2,7 @@
 
 ### I'm a multidisciplinary learner and love challenges. Feel free to check out my projects below.
 
-## Projects:
+## Selected Works:
 
 ### 🤖 [Slip-Detecting Robot Gripper](https://github.com/SimonB111/portfolio/blob/main/spikeSound/README.md)
 
