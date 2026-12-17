@@ -11,14 +11,14 @@
 <img width="auto" height="100" alt="gripper" src="https://github.com/user-attachments/assets/9b01defe-e550-4ebc-8d13-75f4b2db4bf7" />
 <img width="auto" height="100" alt="slip_pcb" src="https://github.com/user-attachments/assets/62ba1de3-96ea-43e4-9461-53a908f9d696" />
 
-
-
+---
 
 ### 🦾 [sEMG Gesture Detection](https://github.com/SimonB111/portfolio/blob/main/myoSensor/README.md)
 * Hand gesture detection using embedded ML and custom surface electromyography sensors.
 * **Technologies:** C++, Python, ESP32, TensorFlow + Keras, KiCad
 <img width="auto" height="100" alt="sEMG" src="https://github.com/user-attachments/assets/32a63d2f-f572-4269-82aa-bfc499063709" />
 
+---
 
 ### 💉 [ENT Robot Nav](https://github.com/SimonB111/ENT-robot-nav)
 * ROS-integrated hand-eye calibration script and bone drilling trajectory generator.
