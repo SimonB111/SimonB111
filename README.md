@@ -1,6 +1,6 @@
 # Simon Brown
 
-### I'm a multidisciplinary learner and love challenges. Feel free to check out my projects below.
+### EE student building embedded ML, custom PCBs, and robotic manipulation/perception systems
 
 ## Selected Works:
 
