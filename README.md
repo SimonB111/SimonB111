@@ -6,7 +6,7 @@
 
 ### 🤖 [Slip-Detecting Robot Gripper](https://github.com/SimonB111/portfolio/blob/main/spikeSound/README.md)
 
-<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<table border="0" cellspacing="0" cellpadding="0" width="70%">
 <tr>
 <td width="70%" valign="middle" align="left">
 
@@ -16,8 +16,8 @@
 </td>
 <td width="30%" valign="middle" align="right">
 
-<img width="100%" alt="gripper" src="https://github.com/user-attachments/assets/9b01defe-e550-4ebc-8d13-75f4b2db4bf7" />
-<img width="100%" alt="slip_pcb" src="https://github.com/user-attachments/assets/62ba1de3-96ea-43e4-9461-53a908f9d696" />
+<img width="70%" alt="gripper" src="https://github.com/user-attachments/assets/9b01defe-e550-4ebc-8d13-75f4b2db4bf7" />
+<img width="70%" alt="slip_pcb" src="https://github.com/user-attachments/assets/62ba1de3-96ea-43e4-9461-53a908f9d696" />
 
 </td>
 </tr>
@@ -27,7 +27,7 @@
 
 ### 🦾 [sEMG Gesture Detection](https://github.com/SimonB111/portfolio/blob/main/myoSensor/README.md)
 
-<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<table border="0" cellspacing="0" cellpadding="0" width="70%">
 <tr>
 <td width="70%" valign="middle" align="left">
 
@@ -37,7 +37,7 @@
 </td>
 <td width="30%" valign="middle" align="right">
 
-<img width="100%" alt="sEMG" src="https://github.com/user-attachments/assets/32a63d2f-f572-4269-82aa-bfc499063709" />
+<img width="70%" alt="sEMG" src="https://github.com/user-attachments/assets/32a63d2f-f572-4269-82aa-bfc499063709" />
 
 </td>
 </tr>
@@ -47,7 +47,7 @@
 
 ### 💉 [ENT Robot Nav](https://github.com/SimonB111/ENT-robot-nav)
 
-<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<table border="0" cellspacing="0" cellpadding="0" width="70%">
 <tr>
 <td width="70%" valign="middle" align="left">
 
@@ -57,7 +57,7 @@
 </td>
 <td width="30%" valign="middle" align="right">
 
-<img width="100%" alt="ent_nav" src="https://github.com/user-attachments/assets/41849bff-9cac-4a40-b965-5f6dd2b55aed" />
+<img width="70%" alt="ent_nav" src="https://github.com/user-attachments/assets/41849bff-9cac-4a40-b965-5f6dd2b55aed" />
 
 </td>
 </tr>
